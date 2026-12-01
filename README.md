@@ -6,7 +6,7 @@
 [релизы](https://github.com/valera-freeman/pod-rukoj-releases/releases) этого репозитория.
 
 - Исходный код: [pod-rukoj](https://github.com/valera-freeman/pod-rukoj) (приватный)
-- Политика конфиденциальности: [PRIVACY.md](https://github.com/valera-freeman/pod-rukoj/blob/main/docs/PRIVACY.md)
+- Политика конфиденциальности: [PRIVACY.md](PRIVACY.md)
 - Поддержка: fr33man495@gmail.com
 
 Сейчас в релизах опубликована тестовая сборка **1.0.0-test.6**. Она подписана
